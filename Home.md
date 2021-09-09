@@ -11,6 +11,9 @@ The first announcement: Navigation info is located near the glossary and all wil
 The main basic components keep the display nice, functional and efficient. 
   ...
 ---
+## Branch/Fork Info
+  ...
+---
 ## Glossary and Index Info
   ...
 ---
